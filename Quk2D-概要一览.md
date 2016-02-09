@@ -24,3 +24,8 @@ PC（游戏平台）
 * 利用道具/地形/机关/策略 使得游戏在竞技中丰富多彩
 * 除了单人竞技之外，还有团队组合式的竞技模式
 * 具有较真实的物理模拟，玩家可以在不同情况下利用物理竞技，使得游戏更加具有策略性
+
+
+**同类竞争产品**
+《Towerfall: Ascension》  [towerfall](http://www.towerfall-game.com/)
+《mutantalienassault》    [mutantalienassault](http://www.mutantalienassault.com/)
